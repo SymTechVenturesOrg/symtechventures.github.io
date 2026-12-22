@@ -295,3 +295,9 @@ body.symmetria-article-page > header.site-header{position:sticky;top:0;z-index:1
   }
   body.symmetria-article-page .site-header .mobile-nav{flex:0 0 auto}
 }
+
+/* V9 prose and figure copy alignment. */
+@media (min-width:1024px) and (hover:hover) and (pointer:fine){html{font-size:150%}}
+@media(max-width:1023px){html{font-size:100%}}
+.symmetria-article-page .paper-content p,.symmetria-article-page .figure-caption,.symmetria-article-page .figure-description,.symmetria-article-page .notice,.symmetria-article-page .notice p{ text-align:justify;text-justify:inter-word;text-align-last:auto;overflow-wrap:break-word;hyphens:auto }
+.symmetria-article-page .paper-content h1,.symmetria-article-page .paper-content h2,.symmetria-article-page .paper-content h3{hyphens:manual;text-align:initial}

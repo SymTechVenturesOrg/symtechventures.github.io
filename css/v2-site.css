@@ -88,3 +88,17 @@ section[id],main[id],.category[id],.project [id^="proj-"]{scroll-margin-top:100p
   .programme-card h3{font-size:clamp(1.3rem,1.15vw,1.7rem)}
   .programme-card p{font-size:clamp(.87rem,.83vw,1.08rem)}
 }
+
+/* V9 final typography and prose treatment. */
+@media (min-width:1024px) and (hover:hover) and (pointer:fine){html{font-size:150%}}
+body, p, .section-heading p, .programme-card p, .paper p, .note-box p, .hero-caption,
+.site-footer p, .figure-caption, .figure-description, .notice, .notice p, .status-note, .status-note p {
+  text-align:justify; text-justify:inter-word; text-align-last:auto; overflow-wrap:break-word; hyphens:auto;
+}
+.section-heading h1,.section-heading h2,.section-heading h3,nav,button,.button,.site-header a {text-align:initial;hyphens:manual}
+#research.programmes .section-heading{display:block}
+#research.programmes .section-heading>p{max-width:none;width:100%;margin:1rem 0 0;text-align:justify;text-justify:inter-word;text-align-last:auto;overflow-wrap:break-word}
+.series-progress{display:flex;justify-content:center;gap:clamp(1rem,4vw,4rem);flex-wrap:wrap;text-align:center;margin:2rem auto}
+.series-progress span{display:grid;color:var(--muted)}.series-progress strong{font-size:1.65rem;color:var(--gold)}
+.series-action{text-align:center}.discussion-feature .section-heading{max-width:none}
+@media(max-width:1023px){html{font-size:100%}}
