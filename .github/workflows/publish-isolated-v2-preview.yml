@@ -1,0 +1,43 @@
+name: Publish isolated V2 preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}preview/
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout production root snapshot
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site-root
+      - name: Checkout release candidate
+        uses: actions/checkout@v4
+        with:
+          ref: release/v2.0-rc1
+          path: candidate
+      - name: Overlay isolated preview only
+        run: |
+          rm -rf site-root/preview
+          cp -a candidate/preview site-root/preview
+          test -f site-root/index.html
+          test -f site-root/preview/index.html
+          test -f site-root/preview/robots.txt
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload complete Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-root
+      - name: Publish Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
