@@ -2,7 +2,7 @@
   "use strict";
   const params = new URLSearchParams(location.search);
   const requested = params.get("src") || "";
-  const allowed = /^images\/symmetria\/paper-0[1-4]\/[A-Za-z0-9_-]+\.webp$/;
+  const allowed = /^images\/symmetria\/paper-0[1-4]\/approved-\d{8}\/[A-Za-z0-9_-]+\.webp$/;
   const stage = document.getElementById("image-stage");
   const image = document.getElementById("full-image");
   const title = document.getElementById("figure-title");
