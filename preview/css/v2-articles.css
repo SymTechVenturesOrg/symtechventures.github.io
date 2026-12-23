@@ -301,3 +301,30 @@ body.symmetria-article-page > header.site-header{position:sticky;top:0;z-index:1
 @media(max-width:1023px){html{font-size:100%}}
 .symmetria-article-page .paper-content p,.symmetria-article-page .figure-caption,.symmetria-article-page .figure-description,.symmetria-article-page .notice,.symmetria-article-page .notice p{ text-align:justify;text-justify:inter-word;text-align-last:auto;overflow-wrap:break-word;hyphens:auto }
 .symmetria-article-page .paper-content h1,.symmetria-article-page .paper-content h2,.symmetria-article-page .paper-content h3{hyphens:manual;text-align:initial}
+
+/* Central V9 correction: consistent figure boundaries and centred tables. */
+body.symmetria-article-page .paper-content figure,
+body.symmetria-article-page .paper-content .paper-figure,
+body.symmetria-article-page .paper-content .paper-figure--cinematic{
+ width:100%;max-width:100%;margin-inline:0;box-sizing:border-box;
+}
+body.symmetria-article-page .paper-content img,
+body.symmetria-article-page .paper-content picture,
+body.symmetria-article-page .paper-content .paper-figure-open{
+ display:block;width:100%;max-width:100%;height:auto;box-sizing:border-box;
+}
+body.symmetria-article-page .paper-content .figure-caption,
+body.symmetria-article-page .paper-content .figure-description,
+body.symmetria-article-page .paper-content figcaption{
+ width:100%;max-width:100%;margin-inline:0;box-sizing:border-box;
+ text-align:justify!important;text-justify:inter-word;text-align-last:auto;
+ overflow-wrap:break-word;hyphens:auto;
+}
+body.symmetria-article-page .paper-content table{
+ display:table;width:auto;max-width:100%;margin:1.5rem auto;
+ table-layout:auto;overflow-wrap:anywhere;
+}
+@media(max-width:740px){
+ body.symmetria-article-page .paper-content th,
+ body.symmetria-article-page .paper-content td{padding:.4rem;overflow-wrap:anywhere;}
+}
