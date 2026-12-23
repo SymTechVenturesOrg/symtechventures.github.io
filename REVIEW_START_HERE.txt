@@ -1,0 +1,11 @@
+SYMMETRIA DISCUSSION PAPERS — LOCAL WEBSITE REVIEW
+
+Open index.html in a current desktop or mobile browser. Choose “Discussion Papers” from the navigation, then open Papers One to Four.
+
+The shared website stylesheet sets the page content to 150% scale on first load. This does not alter the browser's own zoom setting; browser zoom can still be changed normally.
+
+This offline review copy combines the current SymTech Ventures website with the Paper One and Paper Two responsive image integrations. Paper Four now uses its approved 1920 × 1080 image masters for Figures 1.1, 4.1, 5.1 and 6.1, with responsive WebP versions and full-resolution PNG links. Existing site artwork remains in slots without an approved final master in the available source set.
+
+This is a local review bundle. It has not been published or deployed.
+
+V3: Desktop root typography 150%, no page zoom. Tablet and smartphone unchanged. Chromium layout checks used inline styles and disabled scripts; full offline visual and interactive QA pending.
